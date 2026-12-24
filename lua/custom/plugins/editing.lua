@@ -12,6 +12,8 @@ vim.pack.add {
 require('oil').setup {
   default_file_explorer = true,
   view_options = { show_hidden = true },
+  -- oil binds <C-h> (split) and <C-l> (refresh); free them for window/tmux pane moves.
+  keymaps = { ['<C-h>'] = false, ['<C-l>'] = false },
 }
 vim.keymap.set('n', '-', '<Cmd>Oil<CR>', { desc = 'Open parent directory (oil)' })
 -- keep <leader>pv as "project view" but open oil instead of netrw
