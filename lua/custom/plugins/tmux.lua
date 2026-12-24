@@ -1,10 +1,5 @@
 -- tmux: <C-h/j/k/l> moves between Neovim splits AND tmux panes as one grid.
--- Pair with this in ~/.tmux.conf (see https://github.com/christoomey/vim-tmux-navigator):
---   is_vim="ps -o state= -o comm= -t '#{pane_tty}' | grep -iqE '^[^TXZ ]+ +(\\S+\\/)?g?(view|l?n?vim?x?|fzf)(diff)?$'"
---   bind-key -n 'C-h' if-shell "$is_vim" 'send-keys C-h' 'select-pane -L'
---   bind-key -n 'C-j' if-shell "$is_vim" 'send-keys C-j' 'select-pane -D'
---   bind-key -n 'C-k' if-shell "$is_vim" 'send-keys C-k' 'select-pane -U'
---   bind-key -n 'C-l' if-shell "$is_vim" 'send-keys C-l' 'select-pane -R'
+-- Pair with ../../../tmux.conf in this repo: ln -sf ~/.config/nvim/tmux.conf ~/.tmux.conf
 local function gh(repo) return 'https://github.com/' .. repo end
 
 vim.pack.add { gh 'christoomey/vim-tmux-navigator' }

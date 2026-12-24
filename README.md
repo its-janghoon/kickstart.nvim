@@ -185,6 +185,16 @@ examples of adding popularly requested plugins.
     * [Restructure the configuration](https://github.com/nvim-lua/kickstart.nvim/issues/218)
     * [Reorganize init.lua into a multi-file setup](https://github.com/nvim-lua/kickstart.nvim/pull/473)
 
+### tmux
+
+`tmux.conf` in this repo pairs with the config: `<C-h/j/k/l>` moves across Neovim splits and tmux
+panes, scroll mode uses vim keys and `y` copies to the system clipboard, `Ctrl+b H/J/K/L` resizes
+panes, and the mouse is on. Link it once:
+
+```sh
+ln -sf ~/.config/nvim/tmux.conf ~/.tmux.conf
+```
+
 ### Install Recipes
 
 Below you can find OS specific install instructions for Neovim and dependencies.
