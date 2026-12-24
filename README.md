@@ -188,8 +188,7 @@ examples of adding popularly requested plugins.
 ### tmux
 
 `tmux.conf` in this repo pairs with the config: `<C-h/j/k/l>` moves across Neovim splits and tmux
-panes, scroll mode uses vim keys and `y` copies to the system clipboard, `Ctrl+b H/J/K/L` resizes
-panes, and the mouse is on. Link it once:
+panes, scroll mode uses vim keys and `y` copies to the system clipboard, and the mouse is on. Link it once:
 
 ```sh
 ln -sf ~/.config/nvim/tmux.conf ~/.tmux.conf
