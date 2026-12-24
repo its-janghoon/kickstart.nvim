@@ -7,7 +7,12 @@ vim.pack.add {
   'https://github.com/MunifTanjim/nui.nvim',
 }
 
-vim.keymap.set('n', '\\', '<Cmd>Neotree reveal<CR>', { desc = 'NeoTree reveal', silent = true })
+-- In an oil buffer the name is `oil:///path/`, which neo-tree can't reveal; open oil's folder instead.
+vim.keymap.set('n', '\\', function()
+  local dir = vim.bo.filetype == 'oil' and require('oil').get_current_dir()
+  if dir then return vim.cmd('Neotree dir=' .. vim.fn.fnameescape(dir)) end
+  vim.cmd 'Neotree reveal'
+end, { desc = 'NeoTree reveal', silent = true })
 
 require('neo-tree').setup {
   filesystem = {
